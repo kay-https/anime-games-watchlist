@@ -1,0 +1,34 @@
+# Anime & Games Watchlist 🎮📺
+
+Pequena aplicação de console em Java para gerenciar uma lista de animes, jogos e séries.
+
+## Funcionalidades
+
+- Cadastrar mídia (nome, tipo, nota, status, comentário)
+- Listar todas as mídias
+- Filtrar por status:
+  - Planejo ver
+  - Vendo
+  - Dropado
+  - Finalizado
+- Editar e remover mídias
+- Persistência em arquivo (`midias.txt`)
+
+## Tecnologias
+
+- Java 8+ (projeto compatível com Java 8)
+- POO (classes de domínio e enums)
+- Collections (`List`)
+- Java 8 Streams para filtro e ordenação
+- Organização em camadas:
+  - `model`
+  - `repository`
+  - `service`
+  - `view`
+
+## Como rodar
+
+1. Certifique-se de ter o Java 8+ instalado.
+2. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/anime-games-watchlist.git
